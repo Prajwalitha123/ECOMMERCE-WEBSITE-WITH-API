@@ -1,0 +1,13 @@
+.footer {
+  background-color: #1a1a2e;
+  color: #ccc;
+}
+
+.footer-link {
+  color: #aaa;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #e94560;
+}

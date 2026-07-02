@@ -1,0 +1,13 @@
+<div class="container text-center" style="margin-top: 56px;">
+  <h2 class="fw-bold mb-4">Our Products</h2>
+
+  <div class="row">
+    @for (item of data; track item.id) {
+      <div class="col">
+        <app-card [product]="item"></app-card>
+      </div>
+    } @empty {
+      <p>There are no items.</p>
+    }
+  </div>
+</div>

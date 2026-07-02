@@ -1,0 +1,36 @@
+.about-hero {
+  background: linear-gradient(135deg, #1a1a2e, #e94560);
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+}
+
+.stat-card {
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-card {
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-avatar {
+  font-size: 3.5rem;
+  background: #f1f3f5;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}

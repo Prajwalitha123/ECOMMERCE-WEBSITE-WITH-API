@@ -1,0 +1,17 @@
+<div class="card p-2" style="width: 18rem;">
+
+  <!-- clicking image navigates to product details -->
+  <img [src]="product.image"
+       class="card-img-top"
+       [alt]="product.title"
+       style="cursor: pointer; max-height: 200px; object-fit: contain;"
+       [routerLink]="['/product', product.id]">
+
+  <div class="card-body">
+    <h5 class="card-title">{{ product.title }}</h5>
+    <p class="card-text">{{ product.description }}</p>
+    <p class="fw-bold" style="color:#e94560;">₹{{ product.price }}</p>
+    <button class="btn btn-dark btn-sm px-3">Add 🛒</button>
+  </div>
+
+</div>
